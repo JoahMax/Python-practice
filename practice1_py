@@ -1,0 +1,15 @@
+tarea = []
+print("¡Bienvenido a Taskmaster!")
+
+while True:
+    print("\n")
+    print("Seleccione una opción:")
+    print("1. Agregar tarea")
+    print("2. Ver tareas")
+    print("3. Marcar tarea como completada")
+    print("4. Eliminar tarea")
+    print("5. Salir")
+    eleccion = input("Ingrese el número de la opción deseada (1 al 5): ")
+
+    if eleccion == '1':
+        print()
